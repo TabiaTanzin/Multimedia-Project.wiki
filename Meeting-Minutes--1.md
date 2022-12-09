@@ -14,6 +14,6 @@ Actions
  
 |           Action                                | 	Allocated team member(s)	|  deadline  |
 |:-----------------------------------------------:|:-------------------------------:|:----------:|
-| Storyboard sketch     	|  MIM, KZM, PB                        	| 10/12/2022 |
-| Script writing                      	|  MIM, KZM, PB                        	| 10/12/2022 |
-| Animation    	|  TH                        	| 10/12/2022 |
+| Storyboard sketch     	|  KZM, PB                        	| 10/12/2022 |
+| Script writing                      	|  KZM, PB                        	| 10/12/2022 |
+| Animation    	|  TH, MIM                        	| 10/12/2022 |
