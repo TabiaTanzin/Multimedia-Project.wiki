@@ -1,5 +1,5 @@
 # Meeting Agenda
-#### Date/Location: 12-December-2022 at 3:00 PM, Google Meet
+#### Date/Location: 9-December-2022 at 3:00 PM, Google Meet
  
  Information Updates/Reminders
 =============================
