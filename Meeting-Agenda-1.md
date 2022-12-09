@@ -4,7 +4,8 @@
  Information Updates/Reminders
 =============================
 * Join all the platforms related to the project for collaboration(GitHub, Slack, Trello).
-Decisions Needed
+
+ Decisions Needed
 ================
 * Decision about the animation platform.
  
