@@ -17,4 +17,5 @@ General Items
   
    1. **MIM, KZM, PB**- Storyboard sketching.<br>
    2. **MIM, KZM, PB**- Script writing<br>
+   3. **TH**- Animation<br>
 
